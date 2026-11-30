@@ -1127,7 +1127,7 @@ GUI
 
 Legközelebb:
 	Dolgozat
-	Playwrighte
+	Playwright
 
 ====================
 
@@ -1143,12 +1143,49 @@ Gyakorláshoz
 Feladat 0112 
 
 
+ng g c home-component
+ng g c about-component
+ng g c periodic-component
+
+ng g s periodic-service
+
+.ts     komponens
+.html   sablon
+.css	stílus
+.spec.ts teszt
+
+of() Observable
+
+return this.periodicList().filter(element => element.allapot === 'Gáz')
+
+return this.periodicList().filter((element) => {
+	return element.allapot === 'Gáz'
+})
 
 
+__Playwright__
+
+create-playwright
+
+npm init playwright@latest
+npm create playwright@latest
 
 
+hengfeltest
 
+https://szit.hu/m/tehengfel/
 
+ <input value="adf">
+
+__Angular projekt tesztelése__
+
+https://szit.hu/m/testorebe/
+storebetest
+iin_storebetest
+
+Újdonságok:
+    await page.getByRole('textbox', { name: 'Jelszó'}).fill('titok')
+    await page.locator('button').click()
 
 
 
