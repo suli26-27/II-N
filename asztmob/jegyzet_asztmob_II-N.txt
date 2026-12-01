@@ -1087,3 +1087,9 @@ Legközelebb:
 	Baloldalon egy gépen van egy .npmrc fájlba, amiban van egy --allow-scripts sor?
 
 
+====================
+
+2026-11-27
+
+Nem volt elmentve
+
