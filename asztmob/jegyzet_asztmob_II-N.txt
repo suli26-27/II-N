@@ -1086,23 +1086,60 @@ Legközelebb:
 	Funkcionális program
 	Baloldalon egy gépen van egy .npmrc fájlba, amiban van egy --allow-scripts sor?
 
-
-====================
-
-2026-11-27
-
-Nem volt elmentve
-
 ====================
 
 2026-12-02
 
 Frontend helyett
 
+__React Native__
+
+Saját gomb
+
+Bekérős feladat
+
+Háromszög területszám
+
+trianglern
+iin_trianglern
+
+https://reactnative.dev/
+expo.dev
 
 
+npx create-expo-app@latest --template blank
+
+Törlés: .npmrc
+
+CustomButton
+CoolButton
+
+components/CoolButton.js
 
 
+components/Header.js
 
+import { StyleSheet } from "react-native"
 
+const Header = () => {}
+export default Header
+const styles = StyleSheet.create({})
+
+ES7+
+	exp
+	nfn
+	rnstyle
+	rnfes minden is
+
+Boby.js
+Triangle.js
+
+Felesleges:
+// import React, { useState } from 'react'
+vagy ez:
+// import  { useState } from 'react'
+vagy ez:
+import React from 'react'
+
+Háromszög területszámító kész
 
