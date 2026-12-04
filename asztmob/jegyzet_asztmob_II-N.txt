@@ -1171,7 +1171,13 @@ rnfes
 
 https://github.com/suli26-27/iin_employeerendes_rn.git
 
-
+Legközelebb:
+	görgetősáv eltűntetése
+	szeparátor használata
+	listafejléc
+	listalábléc
+	adattárolás (böngészőben localStorage)
+	REST API
 
 
 
