@@ -1162,8 +1162,14 @@ U+2022
 https://en.wikipedia.org/wiki/List_of_Unicode_characters
 https://en.wikipedia.org/wiki/Bullet_(typography)
 
+employeerendes_rn
 
+npx create-expo-app@latest employeerendes_rn --template blank-typescript
 
+ES7+:
+rnfes
+
+https://github.com/suli26-27/iin_employeerendes_rn.git
 
 
 
