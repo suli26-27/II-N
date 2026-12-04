@@ -1143,3 +1143,49 @@ import React from 'react'
 
 Háromszög területszámító kész
 
+====================
+
+2026-12-04
+
+__FlatList___
+
+szit.hu
+Oktatás > Telefon > Feladatok
+
+Dia
+
+unicode wiki
+
+Unicode karakter
+U+2022
+•
+https://en.wikipedia.org/wiki/List_of_Unicode_characters
+https://en.wikipedia.org/wiki/Bullet_(typography)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
