@@ -1187,6 +1187,42 @@ iin_storebetest
     await page.getByRole('textbox', { name: 'Jelszó'}).fill('titok')
     await page.locator('button').click()
 
+====================
+
+2026-12-07
+
+__Playwright CodeGen__
+
+szit.hu
+Oktatás > Web > Playwright
+
+https://szit.hu/m/testorebe/
+
+storetest2
+
+Assert text
+Assert value
+
+__Dolgozat__
+
+Időpont: 2026-12-16
+Téma: REST API elérés
+
+szit.hu
+Web > Feladatok > Kliens
+
+Feladat 0358
+
+prodes/
+  |-food_store_api
+  |-food_store_web
+
+ng g c home-component
+ng g c about-component
+ng g c product-component
+
+ng g s shared/product-service
+npm i bootstrap
 
 
 
