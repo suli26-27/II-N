@@ -1179,18 +1179,62 @@ Legközelebb:
 	adattárolás (böngészőben localStorage)
 	REST API
 
+====================
+
+2026-12-09
+
+Asztali- és mobilalkalmazások fejlesztése
+
+__Dolgozat__
+Ma
+200%
+1 hét
+Téma: JavaFX REST API elérése
+
+szit.hu
+Oktatás > Programozás > Feladatok > REST Kliens
+
+https://szit.hu/doku.php?id=oktatas:programozas:feladatok:rest_kliens#feladat_009
+
+https://central.sonatype.com/
 
 
+git commit -m "Kezdés" --amend
 
 
+class Valmai {
+	class Mas {}
+}
+
+szit.hu/int
+
+Kész a dolgozat gyakorlat
+https://github.com/suli26-27/iin_travel_desktop.git
+
+__React Native__
+
+https://github.com/suli26-27/iin_employeerendes_rn.git
+
+const Separator = () => {
+    return(<View style={{backgroundColor: 'red', height: 10,}}></View>)
+}
+
+<FlatList
+    ItemSeparatorComponent={Separator}
+	{/*...*/}
+</FlatList>
 
 
+__React Native adattárolás__
 
+tarolo
 
+npx create-expo-app@latest tarolo --template blank
 
+Body.js
 
-
-
+Legközelebb:
+	React Native REST API elérés
 
 
 
