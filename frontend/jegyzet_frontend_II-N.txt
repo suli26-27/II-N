@@ -1273,6 +1273,15 @@ ng new termekek
 
 Felhasználó-kezelés
 
+admin-user-component
+
+https://github.com/suli26-27/iin_termekek.git
+
+Kosárba helyezés:
+	Kérdéses: Navigáljunk a kosárba?
+	Ha navigálunk át kell vinni az azonosítót
+
+
 
 
 
