@@ -1224,6 +1224,65 @@ ng g c product-component
 ng g s shared/product-service
 npm i bootstrap
 
+====================
+
+2026-12-14
+
+__Dolgozat gyakorlás befejezése__
+
+https://github.com/oktatapi/food_store_api.git
+https://github.com/suli26-27/food_store_web.git
+
+git log
+
+kozos-tablazat
+Kész
+
+__Billentyűzet figyelése__
+
+(click)="valami()"
+(keyup)="valami()
+
+belep/
+ng new belep
+
+home
+login
+
+__Táblázat rugalmasan__
+
+A dolgozatmintában lett megvalósítva.
+
+__Routing alkönyvtárakkal__
+
+localhost:8000/home
+localhost:8000
+localhost:8000/login
+localhost:8000/products      kártyák
+
+localhost:8000/admin/
+localhost:8000/admin/login
+localhost:8000/admin/products  táblázat
+
+termekek
+ng new termekek
+	home-component
+    admin-component
+	product-component
+	admin-product-component
+
+Felhasználó-kezelés
+
+
+
+
+
+
+
+
+
+
+
 
 
 
