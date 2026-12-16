@@ -1310,7 +1310,8 @@ app/
 
 ng g c admin/admin-layout-component
 ng g c admin/admin-bicycle-component
-ng g c admin/user-bicycle-component
+ng g c admin/user-component
+ng g c admin/dashboard-component
 
 ng g c store/store-layout-component
 ng g c store/bicycle-component
@@ -1321,12 +1322,33 @@ ng g c store/register-component
 ng g s shared/bicycle-service
 
 
+kerekshop.hu/
+kerekshop.hu/bicycle
+
+kerekshop.hu/admin/bicycle
+
+__Dinamikus útvonalak__
 
 
+kerekshop.hu/bicycle/5
+
+bicycle-details-component
+
+ng g c store/bicycle-details-component
 
 
+authService
+loggedIn
 
-
+Legközelebb:
+	kereshop folytatás
+		kosár
+		CartService
+			Itt tartjuk kosár tartalmát
+		admin felület
+			navigáció mindig egymás alatt
+			függőlegesen töltse ki a helyet
+			komponensek készítése
 
 
 
