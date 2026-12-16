@@ -1281,11 +1281,44 @@ Kosárba helyezés:
 	Kérdéses: Navigáljunk a kosárba?
 	Ha navigálunk át kell vinni az azonosítót
 
+====================
+
+2026-12-16
+
+___Frontend___
 
 
+__kerekshop__
 
+Backend
+https://github.com/oktatapi/bicycles_api_lar.git
 
+ng new kereshop
 
+app/
+ |-admin/
+ |   |-admin-layout-component/
+ |   |-admin-bicycle-component/
+ |   |-user-component
+ |
+ |-store/
+     |-store-layout-component/
+     |-bicycle-component/
+     |-about-component/
+     |-register-component
+     |-login-component
+
+ng g c admin/admin-layout-component
+ng g c admin/admin-bicycle-component
+ng g c admin/user-bicycle-component
+
+ng g c store/store-layout-component
+ng g c store/bicycle-component
+ng g c store/about-component
+ng g c store/login-component
+ng g c store/register-component
+
+ng g s shared/bicycle-service
 
 
 
