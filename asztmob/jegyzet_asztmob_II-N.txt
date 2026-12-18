@@ -1309,6 +1309,22 @@ export default Body
 
 const styles = StyleSheet.create({})
 
+====================
+
+2026-12-18
+
+__JavaFX ötös lottó__
+
+otoslotto/
+
+Feladat 1019
+
+https://github.com/suli26-27/iin_otoslotto.git
+
+
+
+
+
 
 
 
